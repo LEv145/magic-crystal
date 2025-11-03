@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "magic-crystal",
+	"version": "${version}",
+	"name": "magic-crystal",
+	"description": "Super-puper mega mod!",
+	"authors": [
+		"LEv145!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/magic-crystal/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"magic_crystal.magic_crystal.Magiccrystal"
+		],
+		"client": [
+			"magic_crystal.magic_crystal.MagiccrystalClient"
+		]
+	},
+	"mixins": [
+		"magic-crystal.mixins.json",
+		{
+			"config": "magic-crystal.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
